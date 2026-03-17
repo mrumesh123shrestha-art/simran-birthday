@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Simran ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial;
+text-align:center;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+}
+
+section{
+padding:60px;
+}
+
+h1{
+font-size:50px;
+}
+
+.gallery img{
+width:200px;
+margin:10px;
+border-radius:15px;
+}
+
+.timeline{
+max-width:600px;
+margin:auto;
+text-align:left;
+font-size:18px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio autoplay loop>
+<source src="lakhau-hajarau.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🎂 Welcome -->
+<section>
+
+<h1>🎂 Happy Birthday Simran ❤️</h1>
+
+<p>From: Umesh 💖</p>
+
+<p>
+Today is a very special day because the most beautiful person in my life was born.
+</p>
+
+</section>
+
+<!-- 💌 Love Message -->
+<section>
+
+<h2>💌 My Message For You</h2>
+
+<p>
+Dear Simran,  
+From the day I met you, my life changed in the most beautiful way.  
+Your smile brings happiness to my heart and your presence makes my world brighter.  
+
+Every moment with you is special to me.  
+I feel lucky to have someone like you in my life.
+
+On your birthday, I just want to say that you mean everything to me.  
+I hope this year brings you happiness, success and endless smiles.
+
+Happy Birthday Simran ❤️  
+With all my love,  
+Umesh
+</p>
+
+</section>
+
+<!-- 📸 Photo Gallery -->
+<section>
+
+<h2>📸 Our Memories</h2>
+
+<div class="gallery">
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+</div>
+
+</section>
+
+<!-- ⏳ Timeline -->
+<section>
+
+<h2>⏳ Our Timeline</h2>
+
+<ul class="timeline">
+
+<li>💖 September 20 – The day we first met</li>
+
+<li>🌹 The day our friendship became special</li>
+
+<li>😊 All the beautiful moments we shared</li>
+
+<li>❤️ Today – Celebrating your birthday (01.03.2083)</li>
+
+</ul>
+
+</section>
+
+<!-- 🎉 Surprise -->
+<section>
+
+<h2>🎉 Birthday Surprise</h2>
+
+<button onclick="confetti()">Click For Surprise 🎁</button>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+
+function confetti(){
+confetti({
+particleCount:200,
+spread:120,
+origin:{y:0.6}
+});
+}
+
+</script>
+
+</body>
+</html>
